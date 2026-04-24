@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Admin</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="neon">⚡ ADMIN PANEL ⚡</h1>
+
+<div class="card">
+<h3>Generate Key</h3>
+<input id="keyValue" placeholder="Coins">
+<button onclick="generateKey()">Generate</button>
+</div>
+
+<div class="card">
+<h3>Add Stock</h3>
+<input id="name" placeholder="Name">
+<input id="price" placeholder="Price">
+<input id="stock" placeholder="Stock">
+<input id="user" placeholder="Username">
+<input id="pass" placeholder="Password">
+<button onclick="addStock()">Add</button>
+</div>
+
+<script type="module" src="firebase.js"></script>
+<script type="module" src="admin.js"></script>
+</body>
+</html>

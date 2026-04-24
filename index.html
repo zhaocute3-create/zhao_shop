@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Zhao Shop Ultra</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg"></div>
+
+<div class="container">
+<h1 class="neon">🔥 ZHAO SHOP 🔥</h1>
+
+<div id="auth">
+<input id="email" placeholder="Email">
+<input id="password" type="password" placeholder="Password">
+<button onclick="register()">Register</button>
+<button onclick="login()">Login</button>
+</div>
+
+<div id="dashboard" style="display:none;">
+<h2>💰 Balance: <span id="balance">0</span></h2>
+
+<input id="key" placeholder="Enter Key">
+<button onclick="useKey()">Use Key</button>
+
+<input id="search" placeholder="Search price" oninput="searchProduct()">
+<div id="products"></div>
+
+<h3>🧾 Purchase History</h3>
+<div id="history"></div>
+
+<h3>🔥 Live Purchases</h3>
+<div id="live"></div>
+</div>
+</div>
+
+<script type="module" src="firebase.js"></script>
+<script type="module" src="user.js"></script>
+</body>
+</html>
